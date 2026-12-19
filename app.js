@@ -24,6 +24,7 @@
     cards.forEach(card => {
       const show = category === 'All' || card.dataset.category === category;
       card.hidden = !show;
+      card.setAttribute('aria-hidden', String(!show));
       if (show) visible += 1;
     });
     filters.forEach(button => {
