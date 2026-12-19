@@ -98,7 +98,7 @@ background-position:center,right center;background-size:cover,62% auto;backgroun
 .enquire{width:100%;padding:12px 10px}
 .about-image{background-position:center center;background-size:cover;background-repeat:no-repeat;border-radius:5px;box-shadow:0 18px 45px rgba(0,0,0,.28);margin-left:auto;margin-right:auto}
 @media(max-width:760px){
-.hero{min-height:560px;background-image:linear-gradient(90deg,rgba(4,13,25,.92),rgba(4,13,25,.68)),url('assets/images/hero-editorial.webp');background-position:center;background-size:cover}
+.hero{min-height:560px;background-image:none}
 .hero-inner{padding:62px 22px}
 .about-image{height:360px;max-width:100%}
 }
@@ -132,6 +132,9 @@ background-position:center,right center;background-size:cover,62% auto;backgroun
 @media(max-width:640px){.categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category{height:220px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product-image{aspect-ratio:4/5}.product-info{padding:11px}.product-info h3{font-size:16px;min-height:2.7em}.product .enquire{font-size:9px;padding:9px 7px}.brand-logo{width:46px;height:46px}.brand-name{font-size:16px}.collection-note{padding:0 12px}}
 @media(max-width:380px){.category{height:190px}.category-label{left:12px;bottom:14px}.category-label h3{font-size:18px}}
 
+
+/* Keep category filtering effective when product cards use flex layout. */
+.product[hidden]{display:none!important}
 </style>
 
 
@@ -243,14 +246,14 @@ background-position:center,right center;background-size:cover,62% auto;backgroun
 <p class="collection-note" id="collectionNote" aria-live="polite">Showing all collections. Select a category to narrow your view.</p>
 <div aria-live="polite" class="products" id="products">
 <article class="product" data-category="Shoes" data-kind="store">
-<div class="product-image"><span class="tag">STORE PHOTOGRAPH</span><img src="assets/images/mens-black-loafers-01.webp" alt="Men’s black leather-look loafers" loading="lazy" decoding="async" width="800" height="1000"/></div>
-<div class="product-info"><div class="product-category">Footwear</div><h3>Men’s black leather-look loafers</h3><div class="product-bottom"><button class="enquire" type="button" data-item="Men’s black leather-look loafers" data-kind="store">ENQUIRE ABOUT THIS ITEM ↗</button></div></div></article>
+<div class="product-image"><span class="tag">STORE PHOTOGRAPH</span><img src="assets/images/mens-black-loafers-01.webp" alt="Men’s black leather" loading="lazy" decoding="async" width="800" height="1000"/></div>
+<div class="product-info"><div class="product-category">Footwear</div><h3>Men’s black leather</h3><div class="product-bottom"><button class="enquire" type="button" data-item="Men’s black leather" data-kind="store">ENQUIRE ABOUT THIS ITEM ↗</button></div></div></article>
 <article class="product" data-category="Shoes" data-kind="store">
 <div class="product-image"><span class="tag">STORE PHOTOGRAPH</span><img src="assets/images/mens-black-loafers-02.webp" alt="Pair of polished black men’s loafers" loading="lazy" decoding="async" width="800" height="1000"/></div>
 <div class="product-info"><div class="product-category">Footwear</div><h3>Polished black men’s loafers</h3><div class="product-bottom"><button class="enquire" type="button" data-item="Polished black men’s loafers" data-kind="store">ENQUIRE ABOUT THIS ITEM ↗</button></div></div></article>
 <article class="product" data-category="Shoes" data-kind="store">
-<div class="product-image"><span class="tag">STORE PHOTOGRAPH</span><img src="assets/images/mens-loafers-03.webp" alt="Black slip-on loafers displayed as a footwear pair" loading="lazy" decoding="async" width="800" height="1000"/></div>
-<div class="product-info"><div class="product-category">Footwear</div><h3>Black slip-on loafers</h3><div class="product-bottom"><button class="enquire" type="button" data-item="Black slip-on loafers" data-kind="store">ENQUIRE ABOUT THIS ITEM ↗</button></div></div></article>
+<div class="product-image"><span class="tag">STORE PHOTOGRAPH</span><img src="assets/images/mens-loafers-03.webp" alt="Black leather displayed as a footwear pair" loading="lazy" decoding="async" width="800" height="1000"/></div>
+<div class="product-info"><div class="product-category">Footwear</div><h3>Black leather</h3><div class="product-bottom"><button class="enquire" type="button" data-item="Black leather" data-kind="store">ENQUIRE ABOUT THIS ITEM ↗</button></div></div></article>
 <article class="product" data-category="Shoes" data-kind="store">
 <div class="product-image"><span class="tag">STORE PHOTOGRAPH</span><img src="assets/images/mens-formal-loafers-04.webp" alt="Men’s formal black loafers with a presentation box" loading="lazy" decoding="async" width="800" height="1000"/></div>
 <div class="product-info"><div class="product-category">Footwear</div><h3>Formal black loafers</h3><div class="product-bottom"><button class="enquire" type="button" data-item="Formal black loafers" data-kind="store">ENQUIRE ABOUT THIS ITEM ↗</button></div></div></article>
